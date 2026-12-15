@@ -2,85 +2,65 @@
 
 [Русский](README.md) / **English**
 
-I write web services and dashboards with FastAPI and Streamlit, find anomalies in data, build multilingual websites and automate calculations on Linux servers.
+I build web services with FastAPI and Streamlit, find anomalies in data, make multilingual websites and automate calculations on Linux servers.
 
-## Services
+## Services and data
 
-<img align="left" width="320" src="assets/orca-web.svg" alt="Job queue and load chart">
-
-### ORCA Web
-
-Dashboard for running calculations on a VPS. Job queue, live logs, CPU and RAM charts, user roles and CSRF protection.
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MrKreet1/orca-web"><img src="assets/orca-web.svg" alt="Job queue and load chart" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/orca-web">ORCA Web</a></h3>
+<p>Dashboard for running calculations on a VPS: job queue, live logs, CPU and RAM charts, user roles.</p>
 <sub>FastAPI, SQLAlchemy, SQLite</sub>
-
-<br clear="left">
-
-<img align="left" width="320" src="assets/cluster-service.svg" alt="Parameter scan with the best point marked">
-
-### ORCA Cluster Service
-
-Containerized service for calculation campaigns. Saves partial progress and can be tested without ORCA itself.
-
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MrKreet1/orca-cluster-service"><img src="assets/cluster-service.svg" alt="Parameter scan with the best point marked" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/orca-cluster-service">ORCA Cluster Service</a></h3>
+<p>Calculation campaigns in a container. Saves partial progress and can be tested without ORCA itself.</p>
 <sub>Python, Docker</sub>
-
-<br clear="left">
-
-## Data and machine learning
-
-<img align="left" width="320" src="assets/anomalies.svg" alt="Cloud of normal records with three flagged outliers">
-
-### Accounting anomaly detection
-
-Finds suspicious records with rules and Isolation Forest, and explains every flag.
-
-<sub>FastAPI, Streamlit, scikit-learn, PostgreSQL, Docker</sub>
-
-<br clear="left">
-
-<img align="left" width="320" src="assets/documents.svg" alt="Records matched to a document, one without a pair">
-
-### Source document matching
-
-Matches accounting records with documents: reads PDFs and scans, runs OCR, scores risk.
-
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MrKreet1/accounting-anomalies"><img src="assets/anomalies.svg" alt="Cloud of normal records with three flagged outliers" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/accounting-anomalies">Accounting anomaly detection</a></h3>
+<p>Finds suspicious records with rules and Isolation Forest, and explains every flag.</p>
+<sub>FastAPI, Streamlit, scikit-learn, PostgreSQL</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MrKreet1/document-matching"><img src="assets/documents.svg" alt="Records matched to a document, one without a pair" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/document-matching">Source document matching</a></h3>
+<p>Matches accounting records with documents: reads PDFs and scans, runs OCR, scores risk.</p>
 <sub>Streamlit, pandas, scikit-learn, Tesseract</sub>
+</td>
+</tr>
+</table>
 
-<br clear="left">
+## Chemistry and websites
 
-## Websites
-
-<img align="left" width="320" src="assets/website.svg" alt="Letters Я, Ә and A for the three site languages">
-
-### Medical center website
-
-Russian, Kazakh and English. Search across 14 specialties, doctors page, WhatsApp booking, SEO markup.
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/MrKreet1/B6_ORCA_campaign"><img src="assets/b6.svg" alt="252 calculations, 10 finalists, one best structure" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/B6_ORCA_campaign">B6 cluster</a></h3>
+<p>252 screening calculations, 10 finalists, frequency checks.</p>
+<sub>Python, Bash, ORCA 6.1</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/MrKreet1/B12_ORCA_workflow"><img src="assets/b12.svg" alt="Computed B12 cluster geometry" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/B12_ORCA_workflow">B12 cluster</a></h3>
+<p>Structures from 3D to planar motifs. Results are preliminary.</p>
+<sub>Python, Bash, ORCA 6.1</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/MrKreet1/clinic-site"><img src="assets/website.svg" alt="Letters Я, Ә and A for the three site languages" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/clinic-site">Medical center website</a></h3>
+<p>Three languages, search across 14 specialties, WhatsApp booking.</p>
 <sub>HTML, CSS, JavaScript</sub>
-
-<br clear="left">
-
-## Computational chemistry
-
-<a href="https://github.com/MrKreet1/B6_ORCA_campaign"><img align="left" width="320" src="assets/b6.svg" alt="252 calculations, 10 finalists, one best structure"></a>
-
-### [B6_ORCA_campaign](https://github.com/MrKreet1/B6_ORCA_campaign)
-
-Search for a stable B6 cluster geometry: 252 screening calculations, 10 finalists at PBE0-D4/def2-TZVP, frequency checks.
-
-<sub>Python, Bash, ORCA 6.1</sub>
-
-<br clear="left">
-
-<a href="https://github.com/MrKreet1/B12_ORCA_workflow"><img align="left" width="320" src="assets/b12.svg" alt="Computed B12 cluster geometry"></a>
-
-### [B12_ORCA_workflow](https://github.com/MrKreet1/B12_ORCA_workflow)
-
-Structure search for the B12 cluster, from 3D to planar motifs. Results are preliminary.
-
-<sub>Python, Bash, ORCA 6.1</sub>
-
-<br clear="left">
+</td>
+</tr>
+</table>
 
 ## Stack
 
