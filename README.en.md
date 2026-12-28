@@ -29,8 +29,8 @@ I build web services with FastAPI and Streamlit, find anomalies in data, make mu
 <sub>FastAPI, Streamlit, scikit-learn, PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MrKreet1/document-matching"><img src="assets/documents.svg" alt="Records matched to a document, one without a pair" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/document-matching">Source document matching</a></h3>
+<a href="https://github.com/MrKreet1/accounting-document-matching"><img src="assets/documents.svg" alt="Records matched to a document, one without a pair" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/accounting-document-matching">Source document matching</a></h3>
 <p>Matches accounting records with documents: reads PDFs and scans, runs OCR, scores risk.</p>
 <sub>Streamlit, pandas, scikit-learn, Tesseract</sub>
 </td>
@@ -42,21 +42,21 @@ I build web services with FastAPI and Streamlit, find anomalies in data, make mu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/B6_ORCA_campaign"><img src="assets/b6.svg" alt="252 calculations, 10 finalists, one best structure" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/B6_ORCA_campaign">B6 cluster</a></h3>
+<a href="https://github.com/MrKreet1/b6-r2scan-pbe0-screening"><img src="assets/b6.svg" alt="252 calculations, 10 finalists, one best structure" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/b6-r2scan-pbe0-screening">B6 cluster</a></h3>
 <p>252 screening calculations, 10 finalists, frequency checks.</p>
 <sub>Python, Bash, ORCA 6.1</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/B12_ORCA_workflow"><img src="assets/b12.svg" alt="Computed B12 cluster geometry" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/B12_ORCA_workflow">B12 cluster</a></h3>
-<p>Structures from 3D to planar motifs. Results are preliminary.</p>
+<a href="https://github.com/MrKreet1/b12-pbe0-geometry-scan"><img src="assets/b12.svg" alt="Computed B12 cluster geometry" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/b12-pbe0-geometry-scan">B12 cluster</a></h3>
+<p>13 types of starting geometries, frequency checks. Results are preliminary.</p>
 <sub>Python, Bash, ORCA 6.1</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/clinic-site"><img src="assets/website.svg" alt="Letters Я, Ә and A for the three site languages" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/clinic-site">Medical center website</a></h3>
-<p>Three languages, search across 14 specialties, WhatsApp booking.</p>
+<a href="https://github.com/MrKreet1/umai-clinic-site-v4"><img src="assets/website.svg" alt="Letters Я, Ә and A for the three site languages" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/umai-clinic-site-v4">Medical center website</a></h3>
+<p>Three languages, 14 specialties, WhatsApp booking.</p>
 <sub>HTML, CSS, JavaScript</sub>
 </td>
 </tr>

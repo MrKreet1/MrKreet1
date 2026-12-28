@@ -29,8 +29,8 @@
 <sub>FastAPI, Streamlit, scikit-learn, PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MrKreet1/document-matching"><img src="assets/documents.svg" alt="Операции, сопоставленные с документом, одна без пары" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/document-matching">Сверка первичных документов</a></h3>
+<a href="https://github.com/MrKreet1/accounting-document-matching"><img src="assets/documents.svg" alt="Операции, сопоставленные с документом, одна без пары" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/accounting-document-matching">Сверка первичных документов</a></h3>
 <p>Сопоставляет операции с документами: читает PDF и сканы, распознаёт текст, оценивает риск.</p>
 <sub>Streamlit, pandas, scikit-learn, Tesseract</sub>
 </td>
@@ -42,21 +42,21 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/B6_ORCA_campaign"><img src="assets/b6.svg" alt="252 расчёта, 10 финальных, одна лучшая структура" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/B6_ORCA_campaign">Кластер B6</a></h3>
+<a href="https://github.com/MrKreet1/b6-r2scan-pbe0-screening"><img src="assets/b6.svg" alt="252 расчёта, 10 финальных, одна лучшая структура" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/b6-r2scan-pbe0-screening">Кластер B6</a></h3>
 <p>252 расчёта в скрининге, 10 финальных, проверка частот.</p>
 <sub>Python, Bash, ORCA 6.1</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/B12_ORCA_workflow"><img src="assets/b12.svg" alt="Рассчитанная геометрия кластера B12" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/B12_ORCA_workflow">Кластер B12</a></h3>
-<p>Структуры от объёмных до планарных. Результаты предварительные.</p>
+<a href="https://github.com/MrKreet1/b12-pbe0-geometry-scan"><img src="assets/b12.svg" alt="Рассчитанная геометрия кластера B12" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/b12-pbe0-geometry-scan">Кластер B12</a></h3>
+<p>13 типов стартовых геометрий, проверка частот. Результаты предварительные.</p>
 <sub>Python, Bash, ORCA 6.1</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/MrKreet1/clinic-site"><img src="assets/website.svg" alt="Буквы Я, Ә и A: три языка сайта" width="100%"></a>
-<h3><a href="https://github.com/MrKreet1/clinic-site">Сайт медцентра</a></h3>
-<p>Три языка, поиск по 14 направлениям, запись через WhatsApp.</p>
+<a href="https://github.com/MrKreet1/umai-clinic-site-v4"><img src="assets/website.svg" alt="Буквы Я, Ә и A: три языка сайта" width="100%"></a>
+<h3><a href="https://github.com/MrKreet1/umai-clinic-site-v4">Сайт медцентра</a></h3>
+<p>Три языка, 14 направлений, запись через WhatsApp.</p>
 <sub>HTML, CSS, JavaScript</sub>
 </td>
 </tr>
