@@ -1,8 +1,29 @@
-<img src="assets/hero-ru.svg" alt="MrKreet1: сервисы на Python, сайты и расчёты для химии" width="100%">
+<img src="assets/hero-ru.svg" alt="MrKreet1: боты и автоматизация, сайты, сервисы на Python и расчёты" width="100%">
 
 **Русский** / [English](README.en.md)
 
-Делаю веб-сервисы на FastAPI и Streamlit, ищу аномалии в данных, собираю многоязычные сайты и автоматизирую расчёты на Linux-серверах.
+Делаю ботов и автоматизацию на n8n и в Telegram, собираю многоязычные сайты, пишу веб-сервисы на FastAPI и Streamlit, ищу аномалии в данных и автоматизирую расчёты на Linux-серверах.
+
+## Боты и автоматизация
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/neuro-tests.svg" alt="Тест на телефоне, сообщение с итогом и бланк для печати" width="100%">
+<h3>Тесты для приёма у невролога</h3>
+<p>Пациент сканирует QR-код и проходит тест на телефоне. Баллы считаются сами, врач получает итог в Telegram и бланк PDF. Семь шкал на трёх языках.</p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<br><sub>Внутренний проект клиники, код закрыт.</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/monitoring.svg" alt="Серверы с индикаторами, график нагрузки и оповещение" width="100%">
+<h3>Мониторинг сервера в Telegram</h3>
+<p>Zabbix следит за сервером клиники, оповещения приходят в Telegram.</p>
+<img src="https://img.shields.io/badge/Zabbix-D40000?style=flat-square" alt="Zabbix"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
+<br><sub>Внутренний проект клиники, код закрыт.</sub>
+</td>
+</tr>
+</table>
 
 ## Сервисы и данные
 
@@ -37,7 +58,7 @@
 </tr>
 </table>
 
-## Химия и сайты
+## Расчёты и сайты
 
 <table>
 <tr>
@@ -66,6 +87,7 @@
 
 **Языки:** <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"><br>
 **Веб:** <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white" alt="Jinja2"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"><br>
+**Автоматизация:** <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Zabbix-D40000?style=flat-square" alt="Zabbix"><br>
 **Данные:** <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"><br>
 **Инфраструктура:** <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Linux_VPS-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux VPS"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
